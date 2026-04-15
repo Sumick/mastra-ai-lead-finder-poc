@@ -1,0 +1,18 @@
+import { handleChatStream } from "@mastra/ai-sdk";
+import { createUIMessageStreamResponse } from "ai";
+import { mastra } from "@/src/mastra";
+
+export const dynamic = "force-dynamic";
+
+export async function POST(req: Request): Promise<Response> {
+  const params = await req.json();
+
+  const stream = await handleChatStream({
+    mastra,
+    agentId: "crm-agent",
+    params,
+    version: "v6",
+  });
+
+  return createUIMessageStreamResponse({ stream });
+}
