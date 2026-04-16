@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CRM Agent",
-  description: "Conversational CRM powered by Mastra AI + Convex",
+  title: "Next.js Starter",
+  description: "Fullstack conversational UI — Mastra AI · Convex · AI SDK",
 };
 
 export default function RootLayout({

@@ -9,7 +9,7 @@ export async function POST(req: Request): Promise<Response> {
 
   const stream = await handleChatStream({
     mastra,
-    agentId: "crm-agent",
+    agentId: "lead-agent",
     params,
     version: "v6",
   });

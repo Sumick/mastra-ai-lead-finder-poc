@@ -1,5 +1,28 @@
 @AGENTS.md
 
+<!-- context7-docs-start -->
+## Fetch current docs before planning or coding
+
+APIs in this project evolve fast — training data is often stale. Use Context7 when:
+- planning a new feature
+- unsure about an API signature, hook, or config option
+- hitting unexpected behaviour that might be a version difference
+
+```bash
+npx ctx7@latest library <name>           # resolve library ID
+npx ctx7@latest docs <libraryId> <query> # fetch focused docs
+```
+
+| Tool | Library ID |
+|------|-----------|
+| Next.js | `/vercel/next.js` |
+| Mastra AI | `/mastra-ai/mastra` |
+| AI SDK | `/vercel/ai` |
+| React | `/facebook/react` |
+
+Skip for: simple styling tweaks, copy changes, pure refactors within existing patterns.
+<!-- context7-docs-end -->
+
 <!-- convex-ai-start -->
 This project uses [Convex](https://convex.dev) as its backend.
 

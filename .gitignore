@@ -42,6 +42,9 @@ mastra.db
 mastra.db-shm
 mastra.db-wal
 
+# generated leads output
+leads.json
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
